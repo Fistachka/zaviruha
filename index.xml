@@ -2,11 +2,11 @@
 <level>
   <owner>Fistachka</owner>
   <repo>zaviruha</repo>
-  <version>v1.0.10</version>
+  <version>v1.0.11</version>
   <next number="1" owner="Fistachka" repo="zaviruha"/>
   <readme>
-    <ru>134f6df280417e5f0340a97789ac9d0902e5edee9be37989a2a056ed366348c0</ru>
-    <en>1b5aa38c9a0044a9ae8b67626bed75391a8ca3acc4187933123fa1ee35d6da0a</en>
+    <ru>ff730cb9d604787e94be7731c10c9bcd3a53214caba5c9d099e6c2d8f5341890</ru>
+    <en>f3ed1ee4ed82a91aa7adc1cdbd03c8af43bb488bcbf0ca62f7fe93d54dcff90a</en>
   </readme>
   <license>b1b99f5538d1fd3702219bff50c665196dfa42f6ee755c37fe41a6178d6bc6e5</license>
   <exercise number="1">
@@ -14,7 +14,7 @@
     <bpm>116</bpm>
     <lowestNote>5</lowestNote>
     <tonalities>8</tonalities>
-    <video name="1t.mp4" size="1117398" type="video/mp4" volume="0.5">425529c98554b8e758b070fceed1a56c1377377d3ac16df81a7a6e5ef1f1cf89</video>
+    <video name="1t.mp4" size="1117398" type="video/mp4" volume="0.5">bf953e5877331b59227bb039f7070efba8b623c27949dbbba7f5f43586b8f971</video>
     <notes>
       <note number="1" values="5" ticks="304" durationTicks="39" ppq="96" velocity="0.702"/>
       <note number="2" values="5" ticks="361" durationTicks="27" ppq="96" velocity="0.614"/>
