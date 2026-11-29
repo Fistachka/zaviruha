@@ -1,4 +1,4 @@
-<span id="ru"><a href='#ru'>🇷🇺</a> &nbsp;&nbsp;&nbsp;<a href='#en'>🇺🇸</a> &nbsp;&nbsp;&nbsp;</span><br><br>
+<img width="4080" height="2720" alt="4(1)" src="https://github.com/user-attachments/assets/c6d5f721-6e84-4991-b853-2ee04e38d99d" /><span id="ru"><a href='#ru'>🇷🇺</a> &nbsp;&nbsp;&nbsp;<a href='#en'>🇺🇸</a> &nbsp;&nbsp;&nbsp;</span><br><br>
 
 "Завируха" ("Белый снег") ВИА "Верасы" 1982г. 1 часть
 ![2](https://github.com/user-attachments/assets/027c23c7-f88c-49fe-bc16-57e158beabb2)
@@ -43,4 +43,10 @@ Ni mashyn, ni lyudzej.
 Previous lesson:
 ![pexels-mccutcheon-1148998](https://github.com/user-attachments/assets/7df95dcc-1e3c-4247-acae-66de63832c11 =200x200)
 stolbitsa.com/fistachka/zurbagan4<br><br>
+
+
+![4](https://github.com/user-attachments/assets/0ed2cf63-51c7-463a-b6c8-496f6e3a2626)
+
+![3](https://github.com/user-attachments/assets/798a0bd2-1b60-4feb-9e3d-75459b1b2bfc)
+
 
